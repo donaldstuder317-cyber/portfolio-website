@@ -4,6 +4,7 @@ import {
   GithubIcon,
   LinkedinIcon,
 } from '@/components/icons/social';
+import { links } from '@/data/links';
 
 const Footer = () => {
   return (
@@ -32,7 +33,7 @@ const Footer = () => {
               </p>
               <div className='flex gap-3'>
                 <a
-                  href='https://www.linkedin.com/'
+                  href={links.linkedin}
                   target='_blank'
                   rel='noreferrer'
                   aria-label='LinkedIn'
@@ -41,7 +42,7 @@ const Footer = () => {
                   <LinkedinIcon className='h-4 w-4' aria-hidden='true' />
                 </a>
                 <a
-                  href='https://github.com/donaldstuder317-cyber'
+                  href={links.github}
                   target='_blank'
                   rel='noreferrer'
                   aria-label='GitHub'
@@ -50,7 +51,7 @@ const Footer = () => {
                   <GithubIcon className='h-4 w-4' aria-hidden='true' />
                 </a>
                 <a
-                  href='https://www.credly.com/users/donald-studer.3541886c'
+                  href={links.credly}
                   target='_blank'
                   rel='noreferrer'
                   aria-label='Credly'

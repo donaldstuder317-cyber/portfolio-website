@@ -1,8 +1,9 @@
 import Image from 'next/image';
 
 import headshot from '@/assets/my-headshot.jpeg';
-import { techIcons } from '@/components/icons/tech';
+import { techGroups } from '@/components/icons/tech';
 import { FlipText } from '@/components/ui/flip-text';
+import { links } from '@/data/links';
 
 export default function Hero() {
   return (
@@ -33,29 +34,33 @@ export default function Hero() {
                 Get In Touch <span className='ml-2'>→</span>
               </a>
               <a
-                href='/Donald-Studer-Resume.pdf'
-                download='Donald-Studer-Resume.pdf'
+                href={links.resume}
+                download={links.resumeFilename}
                 className='border-pacific-cyan/60 bg-surface-base text-alabaster-grey hover:bg-pacific-cyan rounded-lg border px-6 py-3 text-sm font-semibold transition hover:text-white'
               >
                 Download Resume <span className='ml-2'>↓</span>
               </a>
             </div>
 
-            <div className='mt-12'>
-              <p className='text-alabaster-grey mb-4 text-[0.68rem] font-semibold tracking-[0.18em] uppercase'>
-                Technologies | Mastered
-              </p>
-              <ul className='flex flex-wrap gap-3'>
-                {techIcons.map((tech) => (
-                  <li
-                    key={tech.name}
-                    className='border-blue-slate bg-surface-raised/85 flex h-11 w-11 items-center justify-center rounded-lg border shadow-none'
-                    title={tech.name}
-                  >
-                    {tech.icon}
-                  </li>
-                ))}
-              </ul>
+            <div className='mt-12 space-y-8'>
+              {techGroups.map((group) => (
+                <div key={group.title}>
+                  <p className='text-alabaster-grey mb-4 text-[0.68rem] font-semibold tracking-[0.18em] uppercase'>
+                    {group.title}
+                  </p>
+                  <ul className='flex flex-wrap gap-3'>
+                    {group.items.map((tech) => (
+                      <li
+                        key={tech.name}
+                        className='border-blue-slate bg-surface-raised/85 flex h-11 w-11 items-center justify-center rounded-lg border shadow-none'
+                        title={tech.name}
+                      >
+                        {tech.icon}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             </div>
           </div>
 
