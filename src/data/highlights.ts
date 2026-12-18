@@ -20,7 +20,8 @@ export const highlights: Highlight[] = [
     Icon: CheckmarkCircle,
     stat: '100%',
     title: 'Clean Code Guarantee',
-    description: 'Every function commented, all dependencies documented.',
+    description:
+      'Built to scale, easy to read, and guaranteed free of mystery bugs.',
   },
   {
     Icon: RocketIcon,
@@ -31,9 +32,9 @@ export const highlights: Highlight[] = [
   },
   {
     Icon: ThumbsUpIcon,
-    stat: '10x',
-    title: 'SEO Best Practice',
+    stat: '#1',
+    title: 'Developer Standards',
     description:
-      'Implementation of 10-core SEO principles right from the first commit.',
+      'Token-authenticated RESTful endpoints designed to keep user data fast.',
   },
 ];

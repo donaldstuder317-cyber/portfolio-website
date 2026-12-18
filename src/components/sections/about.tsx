@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { FlipText } from '@/components/ui/flip-text';
 
 export default function About() {
@@ -24,13 +26,12 @@ export default function About() {
               testing before deployment.
             </p>
           </div>
-          {/* TODO: this control has no destination yet. */}
-          <button
-            type='button'
-            className='border-pacific-cyan/60 hover:border-pacific-cyan hover:bg-pacific-cyan/10 mt-8 rounded-lg border bg-transparent px-5 py-3 text-sm font-semibold text-white transition'
+          <Link
+            href='/about'
+            className='border-pacific-cyan/60 hover:border-pacific-cyan hover:bg-pacific-cyan/10 mt-8 inline-block rounded-lg border bg-transparent px-5 py-3 text-sm font-semibold text-white transition'
           >
             Learn More About Me <span className='ml-2'>→</span>
-          </button>
+          </Link>
         </div>
 
         <div className='flex items-center'>
