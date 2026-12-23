@@ -80,7 +80,7 @@ export const projects: Project[] = [
   },
   {
     id: '03',
-    name: 'Coming Soon: BoondockBase',
+    name: 'BoondockBase',
     fullName: 'BoondockBase',
     description:
       'Off-grid dispersed camping, public-land ownership verification, and a vehicle-specific gear loadout planner.',
@@ -93,9 +93,18 @@ export const projects: Project[] = [
       'OpenAPI Documentation & CI/CD Pipelines',
       'WCAG Accessibility & Error Boundaries',
     ],
-    image: null,
-    gallery: [],
-    url: null,
+    image: '/images/boondockbase.png',
+    gallery: [
+      {
+        src: '/images/boondockbase.png',
+        alt: 'BoondockBase map search with a dispersed camping site detail card',
+      },
+      {
+        src: '/images/boondockbase-2.png',
+        alt: 'BoondockBase basecamp page with a 7-day forecast and weather advisory',
+      },
+    ],
+    url: 'https://boondockbase.duckdns.org/login',
     accent: 'from-iron-grey/50 via-pacific-cyan/20 to-transparent',
   },
   {
